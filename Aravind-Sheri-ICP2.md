@@ -13,5 +13,7 @@ Task: Design a page that should take two text fields State and City of USA and d
 5. For the details of weather for the particular city, we have to provide the City name and State id and click on the button Weather Details for fetching all the details of the entered city weather on that particular time.
 
 Steps and Outputs Screenshots:
+1. Weather_Forecast Project:
+
 
 
